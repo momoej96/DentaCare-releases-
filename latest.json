@@ -1,8 +1,8 @@
 {
-  "version": "1.3.23",
-  "url": "https://raw.githubusercontent.com/momoej96/DentaCare-releases-/main/DentaCare-Setup-1.3.23.exe",
-  "size": 17387660,
-  "sha256": "1cc9d0639c72b9a707f6af33b5d5a9b828586bee1ccbea8a8eb3a9a4448a05b0",
-  "notes": "⚠️ مهم: خذ نسخة احتياطية من بياناتك قبل التحديث\n• تحسين أمني وتشفير أقوى لبيانات العيادة\n• ترتيب شكلي لبعض الواجهات\n• تفاصيل الزرعات والتقويم: كتابة أسهل وأسرع\n• الخصومات: أسهل وأسرع وأذكى",
-  "sig": "f15ee6c31c8014103a5770601c6d26be6c6e76f3ae5bac7ee47bebd1f311154c4a7816629be3e5602e965ece1bb22ed56437f42125afc453c6509554c9e79604"
+  "version": "1.3.27",
+  "url": "https://raw.githubusercontent.com/momoej96/DentaCare-releases-/main/DentaCare-Setup-1.3.27.exe",
+  "size": 17540063,
+  "sha256": "9c52b4dfcea54ff4b827b96e3e3aa21f28a8a32968500efc87a99bcec70bf1a7",
+  "notes": "تحسينات بالاستخدام وتسهيل الوصول للإجراءات بجلسات متعددة\nتحسينات لوضع المخزون\nتحسينات عامة أخرى",
+  "sig": "53a30fda1aaa054ac1e35db9d7f9a98668f4cf0342699b72490c6035f0748eced3861c982117f3800fa8d033c588d2667cc32f199ffe6730c742152929af9809"
 }
