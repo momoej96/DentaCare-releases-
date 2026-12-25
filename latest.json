@@ -1,8 +1,10 @@
 {
-  "version": "1.3.33",
-  "url": "https://raw.githubusercontent.com/momoej96/DentaCare-releases-/main/DentaCare-Setup-1.3.33.exe",
-  "size": 18209707,
-  "sha256": "ef6c75b652e59f750398f72b17fb8f9f77426a1c330ed4ba0ad718dc8974c1eb",
-  "notes": "الإعدادات صارت أرتب وأقصر: بيانات العيادة، الوصفة، المظهر، النسخ الاحتياطي، والأجهزة — وكلشي ينحفظ وحده\nتكدر تحذف أي دواء ضفته: افتح الدواء من «الوصفة الطبية» واضغط «حذف الدواء»\nحاسبة جديدة؟ سجّل بنفس حساب جوجل وكلشي ينتقل وحده: البيانات والتفعيل والمزامنة ويا باقي حاسبات العيادة والسنسر\nاشتغل من البيت: اربط حاسبة البيت ويا العيادة عن طريق الإنترنت، واللي تكتبه بأي وحدة يوصل للثانية",
-  "sig": "b1e00682b28fa4fc89d51cd9446e1a1afb05606b3d4db68a976137f7699e45b55a86bcb6dda96218bc3d6a67ffd4f868d41fa2b81caac5bee16dcca7b8322f03"
+  "version": "1.3.38",
+  "url": "https://raw.githubusercontent.com/momoej96/DentaCare-releases-/main/DentaCare-Setup-1.3.38.exe",
+  "size": 26249668,
+  "sha256": "5395a98cea0742e1c140292758da53e58346c7fdbb615778fa9e984023a01ec0",
+  "notes": "🦷 سنسرك يمشي ويا بياناتك: تضيفه مرة وحدة وأي حاسبة بعيادتك تلكاه جاهز، بلا برنامج الشركة\n💰 حساب التقويم والزراعة: كل دفعاتهم تبقى عليهم، وكل دفعة بسطرها وتاريخها بآخر جلسة\n🩻 الأشعة أوضح وبلا حبيبات، وناعم وواضح وقوي يشتغلن حتى على الصورة بعد ما تنحفظ، والسطوع والتباين بخطوات صغيرة\n📱 الأجهزة المربوطة نفسها بكل أجهزتك: الحاسبات والموبايلات، وتكدر تسمّي أو تشيل أي جهاز من أي مكان",
+  "notes_en": "🦷 Your sensor travels with your data: add it once and any computer in your clinic finds it ready, without the vendor program\n💰 Orthodontic and implant accounts: their payments stay on them, each payment on its own line with its date in the last session\n🩻 X-rays are clearer with less grain, Soft/Clear/Strong now work on saved images too, and brightness and contrast move in small steps\n📱 The same linked devices on all your devices: computers and phones, and you can rename or remove any device from anywhere",
+  "notes_ckb": "🦷 سەنسەرەکەت لەگەڵ داتاکەت دەڕوات: یەک جار زیادی دەکەیت و هەر کۆمپیوتەرێکی کلینیکەکەت ئامادەی دەبینێت، بێ بەرنامەی کۆمپانیا\n💰 حیسابی ڕێکخستنی ددان و چاندن: پارەدانەکانیان لەسەر خۆیان دەمێنێت، هەر پارەدانێک بە دێڕ و ڕێکەوتی خۆی لە دوا دانیشتندا\n🩻 تیشکەکان ڕوونترن و بێ دەنکۆڵەن، نەرم و ڕوون و بەهێز لەسەر وێنەی پاشەکەوتکراویش کار دەکەن، و ڕووناکی و جیاوازی بە هەنگاوی بچووک دەگۆڕێن\n📱 هەمان ئامێرە بەستراوەکان لەسەر هەموو ئامێرەکانت: کۆمپیوتەر و مۆبایلەکان، و دەتوانیت هەر ئامێرێک لە هەر شوێنێکەوە ناو بنێیت یان لاببەیت",
+  "sig": "96a8e717229e88953d20f34b99c04ebe83de96bafd94e6c472ba523dda6ac0c8a0b4dd1d49fc71db8316f632361dee61f59eca3343c6c6467b4ed63ef55a4e04"
 }
